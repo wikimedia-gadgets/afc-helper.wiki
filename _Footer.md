@@ -1,1 +1,1 @@
-**AFCH** / open source under GPLv3
+**AFCH** / open source licensed under GPLv3
