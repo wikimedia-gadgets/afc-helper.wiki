@@ -19,16 +19,16 @@ To launch AFCH, click on the upside-down triangle icon in the toolbar on an AFC-
 
 AFCH has many features. When reviewing a submission, a subset of the following options will be available depending on the automatically parsed submission status.
 
- * [Submit](#Submit)
- * [Accept](#Accept)
- * [Decline](#Decline)
- * [Comment](#Comment) _(always available)_
- * [Tag for G13 speedy deletion](#G13 speedy deletion)
- * [Postpone G13 speedy deletion](#G13 speedy deletion)
+ * [Submit](#submit)
+ * [Accept](#accept)
+ * [Decline](#decline)
+ * [Comment](#comment) _(always available)_
+ * [Tag for G13 speedy deletion](#g13-speedy-deletion)
+ * [Postpone G13 speedy deletion](#g13-speedy-deletion)
 
 Additionally, clicking on the `<` to the right of the main buttons reveals the following additional options:
 
- * Clean submission
+ * [Clean submission](#clean)
  * Mark/unmark as under review _(context-sensitive)_
 
 After performing any of these actions, the page will reload in place, allowing you to inspect your changes. Diff links are available for each edit the script made automatically.
