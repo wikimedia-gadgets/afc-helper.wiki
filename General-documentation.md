@@ -60,7 +60,7 @@ After the "Accept & publish" button is pressed, the article is published and [cl
 
 Currently-submitted articles can be declined. When declining a submission, you will be prompted for a rationale.
 
-> **Tip**: Your most frequently used rationales are shown at the top of the menu for easy access. This list is built automatically as you use AFCH.
+> **Tip**: Your most recently used rationales are shown at the top of the menu for easy access. This list is built automatically as you use AFCH.
 
 When declining, you can also choose to blank or tag applicable submissions for deletion.
 
