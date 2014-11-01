@@ -1,1 +1,1 @@
-**AFCH** / open source licensed under GPLv3
+**AFCH**, the Articles for Creation helper script / open source licensed under GPLv3
