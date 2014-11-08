@@ -4,5 +4,5 @@ Welcome to the `afch-rewrite` documentation.
 
 ### Other links
 
- * [On-wiki feedback location](https://en.wikipedia.org/wiki/WT:AFCHRW)
+ * [On-wiki feedback location](https://en.wikipedia.org/wiki/WT:AFCH)
  * [Development board](https://trello.com/b/k8tysNnF/afch-development)
