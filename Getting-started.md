@@ -9,7 +9,7 @@ In order to contribute to AFCH, you'll need to have a few things set up first:
 1. Your own **GitHub account** ([create it!](https://github.com/join)). No worries, it's 100% free and can be used to contribute to hundreds of thousands of open source projects from around the globe.
 2. **git** installed and configured on your computer. [Here's a handy guide.](https://help.github.com/articles/set-up-git/)
 
-If you wish to be able to test your code (Which, of course, one should definitely do) you will also need:
+If you wish to be able to test your code (which, of course, one should definitely do) you will also need:
 
 1. **node** installed on your machine. [Download it here.](http://nodejs.org/)
 1. **gruntjs** installed as well. [How-to.](http://gruntjs.com/getting-started)
