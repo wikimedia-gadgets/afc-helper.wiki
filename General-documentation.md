@@ -1,4 +1,4 @@
-Welcome to AFCH, a powerful tool for reviewing Articles for creation submissions. The tool aims to be largely intuitive; if you find elements of the software unclear, [do let us know](https://en.wikipedia.org/wiki/WT:AFCHRW)!
+Welcome to AFCH, a powerful tool for reviewing Articles for creation submissions. The tool aims to be largely intuitive; if you find elements of the software unclear, [do let us know](https://en.wikipedia.org/wiki/Wikipedia_talk:WikiProject_Articles_for_creation/Helper_script)!
 
 ## Where does AFCH run?
 AFCH runs on AFC-applicable pages that begin with any of the following strings:
@@ -84,4 +84,3 @@ A number of difference routines remove and modify submission content based on a 
  * external link to wikilink conversion (`[http://en.wikipedia.org/wiki/Apple Apple] -> [[Apple]]`, as well as numerous special cases)
  * removal of unneeded HTML comments (for example, prompts to "`Press the save page button...`" or "`EDIT BELOW THIS LINE`"
  * reference correction: move references after end punctuation, removal of unnecessary whitespace, and more
-
