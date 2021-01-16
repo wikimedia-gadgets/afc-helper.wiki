@@ -1,3 +1,5 @@
+*Note: **This guide has been superseded** by [Wikipedia:WikiProject Articles for creation/Helper script/Contributing](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Articles_for_creation/Helper_script/Contributing) but may still contain helpful information.*
+
 *Note: This guide is written for newcomers to the open source world, but it does assume basic knowledge of the workings of Wikipedia. The [Getting Started guide](https://en.wikipedia.org/wiki/Help:Getting_started) to Wikipedia may be a useful resource for those new to the encyclopedia.*
 
 You want to contribute to the Articles for Creation Helper Script? Awesome, we're excited to have your support! Since AFCH is open source, anyone can contribute &ndash; we welcome all constructive changes, large and small.
